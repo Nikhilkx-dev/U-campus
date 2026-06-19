@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.*
+logs/*.log
+*.test.js
+*.spec.js
+tests/
+.git
+.gitignore
+README.md
+nodemon.json
+.eslintrc*
+.prettierrc*
